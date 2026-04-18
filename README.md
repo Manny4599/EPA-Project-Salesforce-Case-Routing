@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # Salesforce DX Project: Next Steps
 
 Now that you’ve created a Salesforce DX project, what’s next? Here are some documentation resources to get you started.
@@ -20,3 +21,6 @@ The `sfdx-project.json` file contains useful configuration information for your 
 =======
 # EPA-Salesforce-AI-Routing
 >>>>>>> f051bd8f255dfb2e949151ed5efa70f7f79b8b1a
+=======
+# EPA-Project-Salesforce-Case-Routing
+>>>>>>> a951dcbc71f46013547588e8bd66a160a18fc711
